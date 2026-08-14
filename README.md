@@ -1,8 +1,6 @@
-## Idiomas
+### 🌐 Idioma
 
-- 🇧🇷 Português (Brasil)
-- 🇺🇸 [English (United States)](README_EN.md)
-- 🇪🇸 [Español](README_ES.md)
+🇧🇷 Português | 🇺🇸 [English](README_EN.md) | 🇪🇸 [Español](README_ES.md)
 
 ---
 
